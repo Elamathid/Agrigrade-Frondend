@@ -1,0 +1,10 @@
+# Dependencies
+agrigrade-frontend/node_modules/
+
+# Build files
+agrigrade-frontend/dist/
+
+# Environment secrets
+agrigrade-frontend/.env.development
+agrigrade-frontend/.env
+agrigrade-frontend/node_modules/
